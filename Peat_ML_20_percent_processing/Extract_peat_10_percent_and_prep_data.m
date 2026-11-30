@@ -669,8 +669,8 @@ save('F:\projects\peat_fire_emissions\data_peatML_10percent\processing_data\Peat
 
 
 
-imagesc(peat_percent_EASE_9km) ; hold on
-plot(Peat_ML_SMAP_col_9kmfull_safe_array(1:10000),Peat_ML_SMAP_row_9kmfull_safe_array(1:10000),'or')
+% imagesc(peat_percent_EASE_9km) ; hold on
+% plot(Peat_ML_SMAP_col_9kmfull_safe_array(1:10000),Peat_ML_SMAP_row_9kmfull_safe_array(1:10000),'or')
 
 
 
@@ -953,14 +953,14 @@ Peat_ML_Burn_date_safe_array = datetime(Peat_ML_Burn_date_safe_array) ;
 
 
 
-plot(Peat_ML_MOD_lon_safe_array,Peat_ML_MOD_lat_safe_array,'o')
+% plot(Peat_ML_MOD_lon_safe_array,Peat_ML_MOD_lat_safe_array,'o')
 
 
 
 load('F:\projects\peat_fire_emissions\data_peatML_10percent\processing_data\MOD_lat_safe_array_full')
 load('F:\projects\peat_fire_emissions\data_peatML_10percent\processing_data\MOD_lon_safe_array_full')
-figure
-plot(MOD_lon_safe_array,MOD_lat_safe_array,'ro')
+% figure
+% plot(MOD_lon_safe_array,MOD_lat_safe_array,'ro')
 
 
 
@@ -1450,7 +1450,7 @@ end
 save('F:\projects\peat_fire_emissions\data_peatML_10percent\processing_data\Koep_landcover_safe','Koep_landcover_safe','-v7.3')
 
 
-sum(isnan(Koep_landcover_safe))
+% sum(isnan(Koep_landcover_safe))
 
 
 
@@ -1698,7 +1698,7 @@ save('F:\projects\peat_fire_emissions\data_peatML_10percent\output_SM\Gfed_500_b
 save('F:\projects\peat_fire_emissions\data_peatML_10percent\output_SM\Peat_ML_Gfed_500_biomes','Peat_ML_Gfed_500_biomes','-v7.3')   ;
 
 
-Peat_ML_Gfed_500_biomes
+% Peat_ML_Gfed_500_biomes
 
 
 
@@ -1766,7 +1766,7 @@ end
 
 
 
-sum(isnan(SM_MTDCA2_fire_safe_p10))
+% sum(isnan(SM_MTDCA2_fire_safe_p10))
 
 
 SM_MTDCA2_fire_safe_p10_Gfed_fill = SM_MTDCA2_fire_safe_p10 ; 
@@ -1808,7 +1808,7 @@ end
 
 
 
-sum(isnan(SM_MTDCA2_fire_safe_p10_PML))
+% sum(isnan(SM_MTDCA2_fire_safe_p10_PML))
 
 
 SM_MTDCA2_fire_safe_p10_PML_Gfed_fill = SM_MTDCA2_fire_safe_p10_PML ; 
@@ -1957,11 +1957,11 @@ save( ...
 'MOD_burn_AGB_before_fire_array','-v7.3')
 
 
-sum(isnan(MOD_burn_AGB_Spawn_before_fire_array))
-sum(isnan(MOD_burn_BGB_Spawn_before_fire_array))
+% sum(isnan(MOD_burn_AGB_Spawn_before_fire_array))
+% sum(isnan(MOD_burn_BGB_Spawn_before_fire_array))
 
 
-histogram(MOD_burn_AGB_Spawn_before_fire_array )
+% histogram(MOD_burn_AGB_Spawn_before_fire_array )
 
 
 save( ...
@@ -2132,14 +2132,14 @@ save( ...
 
 
 
-sum(isnan(Peat_ML_MOD_burn_AGB_before_fire_array))
-sum(isnan(Peat_ML_MOD_burn_AGB_Spawn_before_fire_array))
-sum(isnan(Peat_ML_MOD_burn_BGB_Spawn_before_fire_array))
+% sum(isnan(Peat_ML_MOD_burn_AGB_before_fire_array))
+% sum(isnan(Peat_ML_MOD_burn_AGB_Spawn_before_fire_array))
+% sum(isnan(Peat_ML_MOD_burn_BGB_Spawn_before_fire_array))
 
 
-histogram(Peat_ML_MOD_burn_AGB_before_fire_array )
-histogram(Peat_ML_MOD_burn_AGB_Spawn_before_fire_array )
-histogram(Peat_ML_MOD_burn_BGB_Spawn_before_fire_array )
+% histogram(Peat_ML_MOD_burn_AGB_before_fire_array )
+% histogram(Peat_ML_MOD_burn_AGB_Spawn_before_fire_array )
+% histogram(Peat_ML_MOD_burn_BGB_Spawn_before_fire_array )
 
 
 
@@ -2258,8 +2258,8 @@ save('F:\projects\peat_fire_emissions\data_peatML_10percent\processing_data\Huge
 
 
 
-sum(isnan(Hugelius_SOC_before_fire_array))
-sum(isnan(Hugelius_Peatgrids_thickness_cm_before_fire_array))
+% sum(isnan(Hugelius_SOC_before_fire_array))
+% sum(isnan(Hugelius_Peatgrids_thickness_cm_before_fire_array))
 
 
 %%%%%%%%%%%%%%%%%%%% here for non peat ml %%%%%%%%%%%%%%%%%%%5555
@@ -2375,8 +2375,8 @@ save('F:\projects\peat_fire_emissions\data_peatML_10percent\processing_data\Huge
 
 
 
-sum(isnan(Hugelius_SOC_before_fire_array))
-sum(isnan(Hugelius_Peatgrids_thickness_cm_before_fire_array))
+% sum(isnan(Hugelius_SOC_before_fire_array))
+% sum(isnan(Hugelius_Peatgrids_thickness_cm_before_fire_array))
 
 
 
@@ -2977,7 +2977,7 @@ save('F:\projects\peat_fire_emissions\data_peatML_10percent\processing_data\ERA_
 
 
 
-plot(ERA_5_025d_latlon_SMAP_map(:,2),ERA_5_025d_latlon_SMAP_map(:,1),'o')
+% plot(ERA_5_025d_latlon_SMAP_map(:,2),ERA_5_025d_latlon_SMAP_map(:,1),'o')
 
 
 
@@ -3160,7 +3160,7 @@ for i = 1:length(SMAP_col_9km_safe_array)
 end
 
 
-sum(isnan(volumetric_soil_water_1_fire_safe))
+% sum(isnan(volumetric_soil_water_1_fire_safe))
 
 
 save('F:\projects\peat_fire_emissions\data_peatML_10percent\processing_data\volumetric_soil_water_1_fire_safe','volumetric_soil_water_1_fire_safe')   ;
@@ -3213,7 +3213,7 @@ for i = 1:length(Peat_ML_SMAP_row_9kmfull_safe_array)
 end
 
 
-sum(isnan(volumetric_soil_water_1_fire_safe_PML))
+% sum(isnan(volumetric_soil_water_1_fire_safe_PML))
 
 
 save('F:\projects\peat_fire_emissions\data_peatML_10percent\processing_data\volumetric_soil_water_1_fire_safe_PML','volumetric_soil_water_1_fire_safe_PML')   ;
@@ -3384,11 +3384,11 @@ plot(ERA_5_SM_array(k,:))
 
 
 
-imagesc(dummy_st_1_read(:,:,1))
-hold on
-plot(cur_rowcol(2),cur_rowcol(1),'.r')
+% imagesc(dummy_st_1_read(:,:,1))
+% hold on
+% plot(cur_rowcol(2),cur_rowcol(1),'.r')
 
-plot(ERA_5_025d_rowcol_SMAP_map_10p(:,2),ERA_5_025d_rowcol_SMAP_map_10p(:,1),'.r')
+% plot(ERA_5_025d_rowcol_SMAP_map_10p(:,2),ERA_5_025d_rowcol_SMAP_map_10p(:,1),'.r')
 
 
 
