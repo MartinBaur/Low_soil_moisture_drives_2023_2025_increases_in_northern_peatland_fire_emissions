@@ -1,1 +1,1 @@
-# Low_soil_moisture_drives_2023_2025_increases_in_northern_peatland_fire_emissions
+# Low soil moisture drives 2023-2025_increases in northern peatland fire emissions
